@@ -1,0 +1,20 @@
+{
+  "name": "@skillet/e2e-tests",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@skillet/cli": "workspace:*",
+    "@skillet/compiler": "workspace:*",
+    "@skillet/core": "workspace:*",
+    "@skillet/install-script": "workspace:*"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.5",
+    "typescript": "^5.7.3",
+    "vitest": "^2.1.8"
+  }
+}

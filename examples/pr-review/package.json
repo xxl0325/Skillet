@@ -1,0 +1,17 @@
+{
+  "name": "@skillet/example-pr-review",
+  "version": "0.1.0",
+  "description": "Example Skillet skill: automated code review from git diff",
+  "private": true,
+  "type": "module",
+  "keywords": ["pr-review", "code-review"],
+  "scripts": {
+    "build": "node ../../packages/cli/dist/bin.js build"
+  },
+  "dependencies": {
+    "@skillet/core": "workspace:*"
+  },
+  "devDependencies": {
+    "@skillet/cli": "workspace:*"
+  }
+}
